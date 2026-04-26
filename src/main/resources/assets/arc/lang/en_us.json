@@ -1,0 +1,13 @@
+{
+  "itemGroup.arc": "Example Mod Tab",
+  "block.arc.example_block": "Example Block",
+  "item.arc.example_item": "Example Item",
+
+  "arc.configuration.title": "Arc Configs",
+  "arc.configuration.section.arc.common.toml": "Arc Configs",
+  "arc.configuration.section.arc.common.toml.title": "Arc Configs",
+  "arc.configuration.items": "Item List",
+  "arc.configuration.logDirtBlock": "Log Dirt Block",
+  "arc.configuration.magicNumberIntroduction": "Magic Number Text",
+  "arc.configuration.magicNumber": "Magic Number"
+}
